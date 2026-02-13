@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>+Rep</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<!-- Хедер с навигацией -->
+<nav class="navbar" role="navigation" aria-label="main navigation">
+    <div class="container">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="index.html">
+                +Rep
+            </a>
+        </div>
+
+        <div class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a href="search.html" class="button is-active" tabindex="-1">
+                                <span class="icon">
+                                    <i class="fas fa-search"></i>
+                                </span>
+                            <span>Поиск</span>
+                        </a>
+                        <a href="faq.html" class="button" tabindex="-1">
+                                <span class="icon">
+                                    <i class="fas fa-question-circle"></i>
+                                </span>
+                            <span>FAQ</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Секция поиска -->
+<section class="section search-section">
+    <div class="container">
+        <!-- Заголовок "Поиск" -->
+        <div class="search-header">
+            <h1 class="search-title">Поиск</h1>
+            <a href="add-player.html" class="button add-player-button" tabindex="-1">
+                <span class="icon">
+                    <i class="fas fa-user-plus"></i>
+                </span>
+                <span>Добавить игрока</span>
+            </a>
+        </div>
+
+        <!-- Поля ввода -->
+        <div class="search-inputs">
+            <div class="field search-field">
+                <div class="control has-icons-left">
+                    <input class="input search-input" type="text" placeholder="Введите никнейм игрока" id="playerInput" tabindex="1">
+                    <span class="icon is-left">
+                        <i class="fas fa-user"></i>
+                    </span>
+                </div>
+            </div>
+
+            <div class="field search-field autocomplete-container">
+                <div class="control has-icons-left has-icons-right">
+                    <input class="input search-input" type="text" placeholder="Введите название игры" id="gameInput" tabindex="2" autocomplete="off">
+                    <span class="icon is-left">
+                        <i class="fas fa-gamepad"></i>
+                    </span>
+                    <span class="icon is-right">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </div>
+                <div class="autocomplete-dropdown" id="gameDropdown"></div>
+            </div>
+        </div>
+
+        <!-- Карточки результатов -->
+        <div class="search-results">
+            <!-- Карточка 1 -->
+            <div class="player-card">
+                <a href="player.html" class="player-card-link">
+                    <div class="player-card-content">
+                        <div class="player-header">
+                            <div class="player-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Player Avatar">
+                                <div class="game-icon">
+                                    <i class="fas fa-gamepad"></i>
+                                </div>
+                            </div>
+                            <h3 class="player-nickname">PlayerName123</h3>
+                        </div>
+                        <div class="player-stats">
+                            <div class="stat-item">
+                                <span class="stat-icon positive">
+                                    <i class="fas fa-thumbs-up"></i>
+                                </span>
+                                <span class="stat-label">Позитивных:</span>
+                                <span class="stat-value">156</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-icon negative">
+                                    <i class="fas fa-thumbs-down"></i>
+                                </span>
+                                <span class="stat-label">Негативных:</span>
+                                <span class="stat-value">12</span>
+                            </div>
+                            <div class="stat-item total">
+                                <span class="stat-label">Общий рейтинг:</span>
+                                <span class="stat-value">92.9%</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="player-card">
+                <a href="player.html" class="player-card-link">
+                    <div class="player-card-content">
+                        <div class="player-header">
+                            <div class="player-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Player Avatar">
+                                <div class="game-icon">
+                                    <i class="fas fa-gamepad"></i>
+                                </div>
+                            </div>
+                            <h3 class="player-nickname">ProGamer456</h3>
+                        </div>
+                        <div class="player-stats">
+                            <div class="stat-item">
+                                <span class="stat-icon positive">
+                                    <i class="fas fa-thumbs-up"></i>
+                                </span>
+                                <span class="stat-label">Позитивных:</span>
+                                <span class="stat-value">243</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-icon negative">
+                                    <i class="fas fa-thumbs-down"></i>
+                                </span>
+                                <span class="stat-label">Негативных:</span>
+                                <span class="stat-value">8</span>
+                            </div>
+                            <div class="stat-item total">
+                                <span class="stat-label">Общий рейтинг:</span>
+                                <span class="stat-value">96.8%</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="player-card">
+                <a href="player.html" class="player-card-link">
+                    <div class="player-card-content">
+                        <div class="player-header">
+                            <div class="player-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Player Avatar">
+                                <div class="game-icon">
+                                    <i class="fas fa-gamepad"></i>
+                                </div>
+                            </div>
+                            <h3 class="player-nickname">GamerTag789</h3>
+                        </div>
+                        <div class="player-stats">
+                            <div class="stat-item">
+                                <span class="stat-icon positive">
+                                    <i class="fas fa-thumbs-up"></i>
+                                </span>
+                                <span class="stat-label">Позитивных:</span>
+                                <span class="stat-value">89</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-icon negative">
+                                    <i class="fas fa-thumbs-down"></i>
+                                </span>
+                                <span class="stat-label">Негативных:</span>
+                                <span class="stat-value">21</span>
+                            </div>
+                            <div class="stat-item total">
+                                <span class="stat-label">Общий рейтинг:</span>
+                                <span class="stat-value">80.9%</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Карточка 4 -->
+            <div class="player-card">
+                <a href="player.html" class="player-card-link">
+                    <div class="player-card-content">
+                        <div class="player-header">
+                            <div class="player-avatar">
+                                <img src="https://via.placeholder.com/80" alt="Player Avatar">
+                                <div class="game-icon">
+                                    <i class="fas fa-gamepad"></i>
+                                </div>
+                            </div>
+                            <h3 class="player-nickname">GamerTag789</h3>
+                        </div>
+                        <div class="player-stats">
+                            <div class="stat-item">
+                                <span class="stat-icon positive">
+                                    <i class="fas fa-thumbs-up"></i>
+                                </span>
+                                <span class="stat-label">Позитивных:</span>
+                                <span class="stat-value">89</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-icon negative">
+                                    <i class="fas fa-thumbs-down"></i>
+                                </span>
+                                <span class="stat-label">Негативных:</span>
+                                <span class="stat-value">21</span>
+                            </div>
+                            <div class="stat-item total">
+                                <span class="stat-label">Общий рейтинг:</span>
+                                <span class="stat-value">80.9%</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Футер -->
+<footer class="footer">
+    <div class="content">
+        <p class="footer-text">
+            +Rep
+        </p>
+        <p class="footer-email">
+            <i class="fas fa-envelope"></i>
+            support@plusrep.com
+        </p>
+    </div>
+</footer>
+
+<script src="/assets/scripts.js"></script>
+</body>
+</html>

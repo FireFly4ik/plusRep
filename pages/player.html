@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль игрока - +Rep</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<!-- Хедер с навигацией -->
+<nav class="navbar" role="navigation" aria-label="main navigation">
+    <div class="container">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="index.html">
+                +Rep
+            </a>
+        </div>
+
+        <div class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a href="search.html" class="button" tabindex="-1">
+                                <span class="icon">
+                                    <i class="fas fa-search"></i>
+                                </span>
+                            <span>Поиск</span>
+                        </a>
+                        <a href="faq.html" class="button" tabindex="-1">
+                                <span class="icon">
+                                    <i class="fas fa-question-circle"></i>
+                                </span>
+                            <span>FAQ</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Секция профиля игрока -->
+<section class="section player-profile-section">
+    <div class="container">
+
+        <!-- Шапка профиля -->
+        <div class="player-profile-header">
+            <div class="player-profile-avatar">
+                <img src="https://via.placeholder.com/150" alt="Player Avatar">
+                <div class="player-profile-game-badge">
+                    <i class="fas fa-gamepad"></i>
+                    <span>Dota 2</span>
+                </div>
+            </div>
+
+            <div class="player-profile-info">
+                <h1 class="player-profile-name">PlayerName123</h1>
+                <p class="player-profile-joined">
+                    <i class="fas fa-calendar-alt"></i>
+                    На платформе с октября 2023 •
+                    <i class="fas fa-trophy"></i>
+                    168 отзывов
+                </p>
+
+                <div class="player-profile-stats-quick">
+                    <div class="stat-quick-item">
+                        <div class="stat-quick-value positive">156</div>
+                        <div class="stat-quick-label">
+                            <i class="fas fa-thumbs-up"></i>
+                            Позитивных
+                        </div>
+                    </div>
+                    <div class="stat-quick-item">
+                        <div class="stat-quick-value negative">12</div>
+                        <div class="stat-quick-label">
+                            <i class="fas fa-thumbs-down"></i>
+                            Негативных
+                        </div>
+                    </div>
+                    <div class="stat-quick-item">
+                        <div class="stat-quick-value rating">92.9%</div>
+                        <div class="stat-quick-label">
+                            <i class="fas fa-star"></i>
+                            Рейтинг
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Подробная статистика -->
+        <div class="player-detailed-stats">
+            <h2 class="section-subtitle">Подробная статистика</h2>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-card-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="stat-card-content">
+                        <div class="stat-card-value">168</div>
+                        <div class="stat-card-label">Всего отзывов</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-card-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-card-content">
+                        <div class="stat-card-value">45</div>
+                        <div class="stat-card-label">Завершенных игр</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="stat-card-content">
+                        <div class="stat-card-value">+12%</div>
+                        <div class="stat-card-label">Рост за месяц</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-card-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-card-content">
+                        <div class="stat-card-value">320ч</div>
+                        <div class="stat-card-label">Время в игре</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Отзывы -->
+        <div class="player-reviews">
+            <h2 class="section-subtitle">Последние отзывы</h2>
+
+            <div class="reviews-list">
+                <!-- Отзыв 1 - Позитивный -->
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <img src="https://via.placeholder.com/50" alt="Reviewer">
+                        </div>
+                        <div class="review-info">
+                            <div class="review-author">GamerPro999</div>
+                            <div class="review-date">
+                                <i class="fas fa-clock"></i>
+                                2 дня назад
+                            </div>
+                        </div>
+                        <div class="review-badge positive">
+                            <i class="fas fa-thumbs-up"></i>
+                            Позитивный
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        Отличный тимейт в CS2! Хорошо общается по микро, дает инфу о врагах, поддерживает команду. Играли 5 катек подряд - всегда на позитиве, даже когда проигрывали. Отличный саппорт и игра в команде. Рекомендую для ранкеда!
+                    </div>
+                </div>
+
+                <!-- Отзыв 2 - Позитивный -->
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <img src="https://via.placeholder.com/50" alt="Reviewer">
+                        </div>
+                        <div class="review-info">
+                            <div class="review-author">TarkovLegend</div>
+                            <div class="review-date">
+                                <i class="fas fa-clock"></i>
+                                5 дней назад
+                            </div>
+                        </div>
+                        <div class="review-badge positive">
+                            <i class="fas fa-thumbs-up"></i>
+                            Позитивный
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        Надежный напарник в Escape from Tarkov. Делился лутом по договоренности, прикрывал при эвакуации. Не бросил, когда получил ранение. Можно доверить спину в PVP. Буду рад сыграть еще раз.
+                    </div>
+                </div>
+
+                <!-- Отзыв 3 - Негативный -->
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <img src="https://via.placeholder.com/50" alt="Reviewer">
+                        </div>
+                        <div class="review-info">
+                            <div class="review-author">BetrayedGamer</div>
+                            <div class="review-date">
+                                <i class="fas fa-clock"></i>
+                                1 неделю назад
+                            </div>
+                        </div>
+                        <div class="review-badge negative">
+                            <i class="fas fa-thumbs-down"></i>
+                            Негативный
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        ПРЕДАТЕЛЬ! В Hunt: Showdown договорились идти вместе, а он выстрелил в спину перед эвакуацией, чтобы забрать весь лут. Не доверяйте этому игроку в экстракшен-шутерах!
+                    </div>
+                </div>
+
+                <!-- Отзыв 4 - Позитивный -->
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="review-avatar">
+                            <img src="https://via.placeholder.com/50" alt="Reviewer">
+                        </div>
+                        <div class="review-info">
+                            <div class="review-author">ValorantPro</div>
+                            <div class="review-date">
+                                <i class="fas fa-clock"></i>
+                                2 недели назад
+                            </div>
+                        </div>
+                        <div class="review-badge positive">
+                            <i class="fas fa-thumbs-up"></i>
+                            Позитивный
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        Топовый дуалист в Valorant! Отличный контроль карты, хорошо использует ульты в решающие моменты. Не токсичный, адекватно реагирует на поражения. Идеальный тимейт для ранговых матчей. 10/10
+                    </div>
+                </div>
+            </div>
+
+            <!-- Кнопка "Показать больше" -->
+            <div class="reviews-load-more">
+                <button class="button load-more-button" tabindex="-1">
+                    <span class="icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                    <span>Показать больше отзывов</span>
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Футер -->
+<footer class="footer">
+    <div class="content">
+        <p class="footer-text">
+            +Rep
+        </p>
+        <p class="footer-email">
+            <i class="fas fa-envelope"></i>
+            support@plusrep.com
+        </p>
+    </div>
+</footer>
+
+<script src="/assets/scripts.js"></script>
+</body>
+</html>
+

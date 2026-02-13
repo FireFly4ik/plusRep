@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Добавить игрока - +Rep</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<!-- Хедер с навигацией -->
+<nav class="navbar" role="navigation" aria-label="main navigation">
+    <div class="container">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="index.html">
+                +Rep
+            </a>
+        </div>
+
+        <div class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a href="search.html" class="button" tabindex="-1">
+                                <span class="icon">
+                                    <i class="fas fa-search"></i>
+                                </span>
+                            <span>Поиск</span>
+                        </a>
+                        <a href="faq.html" class="button" tabindex="-1">
+                                <span class="icon">
+                                    <i class="fas fa-question-circle"></i>
+                                </span>
+                            <span>FAQ</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Секция добавления игрока -->
+<section class="section add-player-section">
+    <div class="container">
+
+        <!-- Заголовок -->
+        <h1 class="add-player-title">Добавить игрока</h1>
+        <p class="add-player-subtitle">
+            Создайте профиль игрока, чтобы другие могли проверить его репутацию и оставить отзывы
+        </p>
+
+        <!-- Форма добавления игрока -->
+        <div class="add-player-form-container">
+            <form id="addPlayerForm" class="add-player-form">
+
+                <!-- Поле никнейма -->
+                <div class="field">
+                    <label class="label">Никнейм игрока</label>
+                    <div class="control has-icons-left">
+                        <input
+                            class="input form-input"
+                            type="text"
+                            id="playerNickname"
+                            placeholder="Введите игровой никнейм"
+                            required
+                            tabindex="1"
+                        >
+                        <span class="icon is-left">
+                            <i class="fas fa-user"></i>
+                        </span>
+                    </div>
+                    <p class="help">Введите точный никнейм игрока, который используется в игре</p>
+                </div>
+
+                <!-- Поле выбора игры -->
+                <div class="field">
+                    <label class="label">Игра</label>
+                    <div class="control has-icons-left has-icons-right autocomplete-container">
+                        <input
+                            class="input form-input"
+                            type="text"
+                            id="playerGame"
+                            placeholder="Начните вводить название игры"
+                            required
+                            tabindex="2"
+                            autocomplete="off"
+                        >
+                        <span class="icon is-left">
+                            <i class="fas fa-gamepad"></i>
+                        </span>
+                        <span class="icon is-right">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                        <div class="autocomplete-dropdown" id="addPlayerGameDropdown"></div>
+                    </div>
+                    <p class="help">Выберите игру из списка или начните вводить название</p>
+                </div>
+
+                <!-- Кнопки -->
+                <div class="form-buttons">
+                    <button type="submit" class="button submit-button" tabindex="3">
+                        <span class="icon">
+                            <i class="fas fa-plus-circle"></i>
+                        </span>
+                        <span>Создать профиль</span>
+                    </button>
+                    <a href="search.html" class="button cancel-button" tabindex="-1">
+                        <span class="icon">
+                            <i class="fas fa-times"></i>
+                        </span>
+                        <span>Отмена</span>
+                    </a>
+                </div>
+
+            </form>
+        </div>
+
+        <!-- Информационный блок -->
+        <div class="info-block">
+            <div class="info-icon">
+                <i class="fas fa-info-circle"></i>
+            </div>
+            <div class="info-content">
+                <h3 class="info-title">Важная информация</h3>
+                <ul class="info-list">
+                    <li>Убедитесь, что никнейм введен правильно</li>
+                    <li>Профиль будет доступен для просмотра и оценки всем пользователям</li>
+                    <li>Создавайте профили только для реальных игроков</li>
+                    <li>Ложные профили будут удалены администрацией</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Футер -->
+<footer class="footer">
+    <div class="content">
+        <p class="footer-text">
+            +Rep
+        </p>
+        <p class="footer-email">
+            <i class="fas fa-envelope"></i>
+            support@plusrep.com
+        </p>
+    </div>
+</footer>
+
+<script src="/assets/scripts.js"></script>
+</body>
+</html>
+
+

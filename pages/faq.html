@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - +Rep</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<!-- Хедер с навигацией -->
+<nav class="navbar" role="navigation" aria-label="main navigation">
+    <div class="container">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="index.html">
+                +Rep
+            </a>
+        </div>
+
+        <div class="navbar-menu">
+            <div class="navbar-end">
+                <div class="navbar-item">
+                    <div class="buttons">
+                        <a href="search.html" class="button" tabindex="-1">
+                                <span class="icon">
+                                    <i class="fas fa-search"></i>
+                                </span>
+                            <span>Поиск</span>
+                        </a>
+                        <a href="faq.html" class="button is-active" tabindex="-1">
+                                <span class="icon">
+                                    <i class="fas fa-question-circle"></i>
+                                </span>
+                            <span>FAQ</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Секция FAQ -->
+<section class="section faq-section">
+    <div class="container">
+        <!-- Заголовок "FAQ" -->
+        <h1 class="faq-title">Часто задаваемые вопросы</h1>
+
+        <!-- Аккордеон с вопросами -->
+        <div class="faq-accordion">
+
+            <!-- Вопрос 1 -->
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <span class="faq-question-text">Что такое +Rep?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>+Rep — это платформа для оценки репутации игроков в командных и экстракшен-шутерах. Перед началом матча вы можете проверить репутацию своих сокомандников или потенциальных союзников, чтобы понять, можно ли им доверять. После игры оставьте отзыв о поведении игрока, чтобы помочь другим принять правильное решение.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 2 -->
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <span class="faq-question-text">Как найти игрока?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Перейдите на страницу "Поиск", введите никнейм игрока или его id игрока в игровом сервисе в первое поле и выберите игру из списка во втором поле. Система автоматически найдет всех подходящих игроков и покажет их карточки с рейтингом репутации.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 3 -->
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <span class="faq-question-text">Как работает система репутации?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>После каждого матча вы можете оставить позитивный или негативный отзыв о поведении игрока в игре. Оцените, был ли он хорошим тимейтом, соблюдал ли договоренности, предал ли вас в критический момент. Общий рейтинг рассчитывается как процент положительных отзывов от общего количества. Чем выше процент, тем больше можно доверять этому игроку.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 4 -->
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <span class="faq-question-text">Как оставить отзыв об игроке?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>После совместной игры найдите профиль игрока через поиск, откройте его карточку и нажмите "Оставить отзыв". Выберите тип отзыва: позитивный, если игрок был хорошим тимейтом и выполнял договоренности, или негативный, если он подвел команду или предал. Опишите ситуацию подробно. Отзыв появится после проверки модератором.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 5 -->
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <span class="faq-question-text">Какие игры поддерживаются?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Платформа поддерживает командные и экстракшен-шутеры: CS:GO, CS2, Valorant, Rainbow Six Siege, Overwatch, Apex Legends, Escape from Tarkov, Hunt: Showdown, The Cycle: Frontier, Warzone, PUBG. Также доступны MOBA-игры: Dota 2, League of Legends. Список игр постоянно расширяется.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 6 -->
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <span class="faq-question-text">Можно ли удалить негативный отзыв?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Удаление отзывов возможно только в случае нарушения правил платформы или предоставления ложной информации. Для этого необходимо обратиться в службу поддержки с описанием проблемы и доказательствами.</p>
+                </div>
+            </div>
+
+            <!-- Вопрос 7 -->
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <span class="faq-question-text">Как связаться с поддержкой?</span>
+                    <span class="faq-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </span>
+                </button>
+                <div class="faq-answer">
+                    <p>Вы можете связаться с нашей службой поддержки по email: support@plusrep.com или через форму обратной связи на сайте. Мы отвечаем на все запросы в течение 24 часов.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Футер -->
+<footer class="footer">
+    <div class="content">
+        <p class="footer-text">
+            +Rep
+        </p>
+        <p class="footer-email">
+            <i class="fas fa-envelope"></i>
+            support@plusrep.com
+        </p>
+    </div>
+</footer>
+
+<script src="/assets/scripts.js"></script>
+</body>
+</html>
