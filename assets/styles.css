@@ -2031,13 +2031,17 @@ input[type="text"]::-ms-clear {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
     gap: 1rem;
     margin-bottom: 1.5rem;
 }
 
 .reviews-top-bar .section-subtitle {
     margin-bottom: 0 !important;
+    flex: 1;
+}
+
+.reviews-top-bar .add-player-button {
+    flex-shrink: 0;
 }
 
 /* ========== МОДАЛЬНОЕ ОКНО ОТЗЫВА ========== */
