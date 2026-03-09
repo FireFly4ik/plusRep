@@ -152,6 +152,125 @@ function initAutocomplete(inputId, dropdownId) {
     }
 }
 
+// ========== МОДАЛЬНОЕ ОКНО ОТЗЫВА ==========
+
+function initReviewModal() {
+    const openBtn     = document.getElementById('openReviewModal');
+    const modal       = document.getElementById('reviewModal');
+    if (!openBtn || !modal) return;
+
+    const closeBtns   = [
+        document.getElementById('closeReviewModal'),
+        document.getElementById('cancelReview'),
+        document.getElementById('reviewModalBg'),
+    ];
+    const submitBtn        = document.getElementById('submitReview');
+    const typePositiveBtn  = document.getElementById('typePositive');
+    const typeNegativeBtn  = document.getElementById('typeNegative');
+    const reviewTextArea   = document.getElementById('reviewText');
+    const charCounter      = document.getElementById('reviewCharCounter');
+    const typeError        = document.getElementById('typeError');
+    const textError        = document.getElementById('reviewTextError');
+
+    let selectedType = null; // 'positive' | 'negative' | null
+
+    // Открыть модальное окно
+    openBtn.addEventListener('click', function () {
+        modal.classList.add('is-active');
+        reviewTextArea.focus();
+    });
+
+    // Закрыть модальное окно
+    closeBtns.forEach(function (btn) {
+        if (!btn) return;
+        btn.addEventListener('click', closeModal);
+    });
+
+    // Закрытие по Escape
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.classList.contains('is-active')) {
+            closeModal();
+        }
+    });
+
+    function closeModal() {
+        modal.classList.remove('is-active');
+        resetModal();
+    }
+
+    function resetModal() {
+        selectedType = null;
+        typePositiveBtn.classList.remove('is-selected-positive', 'is-selected-negative');
+        typeNegativeBtn.classList.remove('is-selected-positive', 'is-selected-negative');
+        reviewTextArea.value = '';
+        reviewTextArea.classList.remove('is-danger');
+        charCounter.textContent = '0 / 250';
+        typeError.textContent = '';
+        textError.textContent = '';
+    }
+
+    // Выбор типа отзыва
+    typePositiveBtn.addEventListener('click', function () {
+        selectedType = 'positive';
+        typePositiveBtn.classList.add('is-selected-positive');
+        typePositiveBtn.classList.remove('is-selected-negative');
+        typeNegativeBtn.classList.remove('is-selected-positive', 'is-selected-negative');
+        typeError.textContent = '';
+    });
+
+    typeNegativeBtn.addEventListener('click', function () {
+        selectedType = 'negative';
+        typeNegativeBtn.classList.add('is-selected-negative');
+        typeNegativeBtn.classList.remove('is-selected-positive');
+        typePositiveBtn.classList.remove('is-selected-positive', 'is-selected-negative');
+        typeError.textContent = '';
+    });
+
+    // Счётчик символов
+    reviewTextArea.addEventListener('input', function () {
+        const len = this.value.length;
+        charCounter.textContent = len + ' / 250';
+        if (len >= 10 && len <= 250) {
+            reviewTextArea.classList.remove('is-danger');
+            textError.textContent = '';
+        }
+    });
+
+    // Отправка / валидация
+    submitBtn.addEventListener('click', function () {
+        let valid = true;
+
+        // Проверка типа отзыва
+        if (!selectedType) {
+            typeError.textContent = 'Пожалуйста, выберите тип отзыва';
+            valid = false;
+        } else {
+            typeError.textContent = '';
+        }
+
+        // Проверка текста
+        const text = reviewTextArea.value.trim();
+        if (text.length < 10) {
+            textError.textContent = 'Отзыв должен содержать не менее 10 символов';
+            reviewTextArea.classList.add('is-danger');
+            valid = false;
+        } else if (text.length > 250) {
+            textError.textContent = 'Отзыв не должен превышать 250 символов';
+            reviewTextArea.classList.add('is-danger');
+            valid = false;
+        } else {
+            textError.textContent = '';
+            reviewTextArea.classList.remove('is-danger');
+        }
+
+        if (!valid) return;
+
+        // Успех — закрываем и выводим уведомление
+        closeModal();
+        alert('Отзыв успешно отправлен!');
+    });
+}
+
 // Инициализация автодополнения при загрузке страницы
 document.addEventListener('DOMContentLoaded', function() {
     // Автодополнение для страницы поиска
@@ -159,6 +278,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Автодополнение для страницы добавления игрока
     initAutocomplete('playerGame', 'addPlayerGameDropdown');
+
+    // Модальное окно отзыва
+    initReviewModal();
 
     // ========== ФОРМА ДОБАВЛЕНИЯ ИГРОКА ==========
     const addPlayerForm = document.getElementById('addPlayerForm');
